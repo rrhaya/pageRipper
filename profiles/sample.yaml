@@ -1,0 +1,33 @@
+job:
+  name: "my-book"
+  outputDir: "./output"
+
+browser:
+  debugPort: 9222
+  tabMatch:
+    type: "titleContains"
+    value: "Kindle"
+
+navigation:
+  type: "key"
+  key: "ArrowRight"
+
+detection:
+  type: "hashRegion"
+  hashRegion:
+    x: 0.15
+    y: 0.12
+    w: 0.70
+    h: 0.76
+  repeatThreshold: 5
+  timeoutMs: 5000
+  initialWaitMs: 15000
+  settleMs: 700
+
+capture:
+  mode: "SHOT"
+  shot:
+    scale: 1
+
+limits:
+  maxPages: 600

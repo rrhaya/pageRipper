@@ -1,0 +1,31 @@
+{
+  "name": "pageripper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Capture paged viewer screenshots from an existing Chrome tab and merge into one PDF.",
+  "bin": {
+    "pageripper": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "shot": "bash ./scripts/run-shot.sh"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "js-yaml": "^4.1.0",
+    "pdf-lib": "^1.17.1",
+    "pino": "^9.4.0",
+    "playwright": "^1.50.1",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.10.2",
+    "@types/yargs": "^17.0.33",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
